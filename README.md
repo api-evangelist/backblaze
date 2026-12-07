@@ -66,7 +66,7 @@
 
 Backblaze is a cloud storage and data backup provider offering B2 Cloud Storage - a low-cost, S3-compatible object storage service. Backblaze provides both a native B2 API and an S3-compatible API, enabling developers to build applications that store unlimited data at a fraction of major cloud provider costs. Features include file versioning, lifecycle rules, event notifications, object lock, cross-region replication, and a Cloudflare bandwidth alliance for zero-egress CDN delivery.
 
-**Areas:** Cloud Storage · Object Storage · Storage · Backup
+**Areas:** Cloud Storage · Object Storage · Storage · Backup · Artificial Intelligence · S3‑compatible · Media · Enterprise
 
 ## Backblaze on APIs.io
 
@@ -117,7 +117,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Backblaze Agentic Access](https://apis.io/agentic-access/backblaze/backblaze-agentic-access/)
 
-#### JSON Schema (42)
+#### JSON Schema (70)
 
 The data models the API reads and writes.
 
@@ -146,7 +146,7 @@ The data models the API reads and writes.
 - [GetUploadPartUrlResponse](https://apis.io/schemas/backblaze/b2-native-api-get-upload-part-url-response/)
 - [GetUploadUrlRequest](https://apis.io/schemas/backblaze/b2-native-api-get-upload-url-request/)
 - [GetUploadUrlResponse](https://apis.io/schemas/backblaze/b2-native-api-get-upload-url-response/)
-- …and 17 more published on APIs.io
+- …and 45 more published on APIs.io
 
 #### JSON Structure (42)
 
@@ -179,11 +179,12 @@ Data models expressed in JSON Structure.
 - [B2 Native Api Get Upload Url Response Structure](https://apis.io/json-structure/backblaze/b2-native-api-get-upload-url-response-structure/)
 - …and 17 more published on APIs.io
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Backblaze B2 Context](https://apis.io/jsonld/backblaze/backblaze-b2-context/)
+- [Backblaze Context](https://apis.io/jsonld/backblaze/backblaze-context/)
 
 #### Vocabulary (1)
 
@@ -234,17 +235,24 @@ Postman and Open Collection request collections.
 - [Backblaze B2 Native Application Keys Notifications API](https://apis.io/collections/backblaze/open-backblaze-notifications-api/)
 - [Backblaze B2 Native API](https://apis.io/collections/backblaze/postman-backblaze-b2-native-api/)
 
-#### Overlays (1)
+#### Overlays (7)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Backblaze Application Keys Api Phrasing Overlay](https://apis.io/overlays/backblaze/backblaze-application-keys-api-phrasing-overlay/)
+- [Backblaze Authorization Api Phrasing Overlay](https://apis.io/overlays/backblaze/backblaze-authorization-api-phrasing-overlay/)
 - [Backblaze B2 Native Api Overlay](https://apis.io/overlays/backblaze/backblaze-b2-native-api-overlay/)
+- [Backblaze Buckets Api Phrasing Overlay](https://apis.io/overlays/backblaze/backblaze-buckets-api-phrasing-overlay/)
+- [Backblaze Files Api Phrasing Overlay](https://apis.io/overlays/backblaze/backblaze-files-api-phrasing-overlay/)
+- [Backblaze Large Files Api Phrasing Overlay](https://apis.io/overlays/backblaze/backblaze-large-files-api-phrasing-overlay/)
+- [Backblaze Notifications Api Phrasing Overlay](https://apis.io/overlays/backblaze/backblaze-notifications-api-phrasing-overlay/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Backblaze — jsonschema rules](https://apis.io/rules/backblaze/backblaze-jsonschema-spectral-rules/)
+- [Backblaze API Rules](https://apis.io/rules/backblaze/backblaze-rules/)
 - [Backblaze API Rules](https://apis.io/rules/backblaze/backblaze-spectral-rules/)
 
 #### Security (3)
@@ -280,10 +288,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.backblaze.com)
 - [Documentation](https://www.backblaze.com/apidocs/)
 - [Getting started](https://www.backblaze.com/docs/cloud-storage-native-api)
+- [API reference](https://www.backblaze.com/apidocs)
 - [Pricing](https://www.backblaze.com/cloud-storage/pricing)
+- [Sign up](https://www.backblaze.com/sign-up/cloud-storage)
 - [Support](https://help.backblaze.com)
 - [Blog](https://www.backblaze.com/blog/)
-- [Terms of service](https://www.backblaze.com/company/terms-of-service)
+- [Security](https://www.backblaze.com/cloud-backup/security)
+- [Compliance](https://www.backblaze.com/cloud-storage/compliance)
+- [Terms of service](https://www.backblaze.com/company/policy/terms-of-service)
 - [Privacy policy](https://www.backblaze.com/company/privacy.html)
 - [GitHub](https://github.com/Backblaze)
 - [Status](https://status.backblaze.com)
